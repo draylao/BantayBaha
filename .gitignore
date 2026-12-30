@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw & processed data
+data/raw/*
+data/processed/*
+*.parquet
+*.csv
+*.duckdb
+*.duckdb.wal
+
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets / OS
+.env
+.DS_Store
+Thumbs.db
